@@ -1,4 +1,4 @@
-Welcome to the github-slideshow wiki!
+
 pkg update
 
 pkg upgrade

@@ -12,3 +12,6 @@ pkg install python2
 pip2 install requests
 
 pip2 install mechanize
+https://github.com/noman275/github-slideshow.wiki.git
+03020093747
+CD wazirgai123
